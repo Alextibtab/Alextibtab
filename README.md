@@ -27,48 +27,54 @@ Welcome to my profile, I'm a software developer my main languages are python, ja
 
 ```text
 💬 Programming Languages: 
-Markdown                 52 mins             ███████████████░░░░░░░░░░   60.76 % 
-QML                      23 mins             ███████░░░░░░░░░░░░░░░░░░   27.28 % 
-TypeScript               8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.99 % 
-Text                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.96 % 
-JavaScript               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+Other                    2 hrs 20 mins       ███████████████░░░░░░░░░░   58.52 % 
+Markdown                 54 mins             ██████░░░░░░░░░░░░░░░░░░░   22.54 % 
+QML                      23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.86 % 
+TypeScript               8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.61 % 
+Python                   7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.31 % 
 
 🔥 Editors: 
-Claude Code              1 hr 27 mins        █████████████████████████   100.00 % 
+Claude Code              2 hrs 31 mins       ████████████████░░░░░░░░░   63.03 % 
+Opencode Cli             1 hr 20 mins        ████████░░░░░░░░░░░░░░░░░   33.60 % 
+OpenCode                 8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.37 % 
 
 🐱‍💻 Projects: 
-quickshell               46 mins             █████████████░░░░░░░░░░░░   53.15 % 
-totd-at-hunt-stats       40 mins             ████████████░░░░░░░░░░░░░   46.85 % 
+tibtab                   1 hr 54 mins        ████████████░░░░░░░░░░░░░   47.51 % 
+quickshell               46 mins             █████░░░░░░░░░░░░░░░░░░░░   19.21 % 
+totd-at-hunt-stats       41 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.41 % 
+RUNext                   26 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.01 % 
+dota2-report             11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.87 % 
 
 💻 Operating System: 
-Linux                    1 hr 27 mins        █████████████████████████   100.00 % 
+Linux                    4 hrs               █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 27 mins (100.0%)
+⏱ AI Coding Time: 4 hrs (100.0%)
 
 ✍️ 842 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 799,066 Input Tokens, 244,982 Output Tokens
+🔤 1,794,883 Input Tokens, 444,562 Output Tokens
 
-💵 $18.69 Estimated AI Cost This Week
+💵 $47.25 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 16 AI Prompts
+🧠 6 AI Sessions, 58 AI Prompts
 
 Fable                    842 lines           █████████████████████████   100.00 % 
+GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 4,801 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
+📚 Verbose Prompter — average 1,758 characters per prompt
+🔁 Iterative Prompter — average 10 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 29/11/2026 06:42:21 UTC
+ Last Updated on 30/11/2026 07:23:49 UTC
 <!--END_SECTION:waka-->
 &nbsp;<div align="center">
   [![Currently Playing](https://now-playing.alextibtab.deno.net/spotify/now-playing.svg)](https://now-playing.alextibtab.deno.net/lastfm/listen)
