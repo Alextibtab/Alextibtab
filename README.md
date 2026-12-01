@@ -9,9 +9,9 @@
 Welcome to my profile, I'm a software developer my main languages are python, java/typescript and java. Some languages I want to learn more about are Rust, C++ and Go. I mainly know web development but am interested in graphics programming using OpenGL or Vulkan.
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-447%20hrs%2037%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-447%20hrs%2050%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-227%20hrs%206%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-229%20hrs%2040%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -27,54 +27,53 @@ Welcome to my profile, I'm a software developer my main languages are python, ja
 
 ```text
 💬 Programming Languages: 
-Other                    2 hrs 20 mins       ███████████████░░░░░░░░░░   58.52 % 
-Markdown                 54 mins             ██████░░░░░░░░░░░░░░░░░░░   22.54 % 
-QML                      23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.86 % 
-TypeScript               8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.61 % 
-Python                   7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.31 % 
+Other                    2 hrs 20 mins       ██████████████████░░░░░░░   72.43 % 
+Markdown                 33 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.21 % 
+TypeScript               8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.47 % 
+Python                   7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.10 % 
+Astro                    3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.70 % 
 
 🔥 Editors: 
-Claude Code              2 hrs 31 mins       ████████████████░░░░░░░░░   63.03 % 
-Opencode Cli             1 hr 20 mins        ████████░░░░░░░░░░░░░░░░░   33.60 % 
-OpenCode                 8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.37 % 
+Claude Code              1 hr 45 mins        ██████████████░░░░░░░░░░░   54.24 % 
+Opencode Cli             1 hr 20 mins        ██████████░░░░░░░░░░░░░░░   41.59 % 
+OpenCode                 8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.17 % 
 
 🐱‍💻 Projects: 
-tibtab                   1 hr 54 mins        ████████████░░░░░░░░░░░░░   47.51 % 
-quickshell               46 mins             █████░░░░░░░░░░░░░░░░░░░░   19.21 % 
-totd-at-hunt-stats       41 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.41 % 
-RUNext                   26 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.01 % 
-dota2-report             11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.87 % 
+tibtab                   1 hr 54 mins        ███████████████░░░░░░░░░░   58.80 % 
+totd-at-hunt-stats       41 mins             █████░░░░░░░░░░░░░░░░░░░░   21.55 % 
+RUNext                   26 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.63 % 
+dota2-report             11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.02 % 
 
 💻 Operating System: 
-Linux                    4 hrs               █████████████████████████   100.00 % 
+Linux                    3 hrs 14 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs (100.0%)
+⏱ AI Coding Time: 3 hrs 14 mins (100.0%)
 
-✍️ 842 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 798 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 1,794,883 Input Tokens, 444,562 Output Tokens
+🔤 1,405,446 Input Tokens, 284,828 Output Tokens
 
-💵 $47.25 Estimated AI Cost This Week
+💵 $33.27 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 58 AI Prompts
+🧠 5 AI Sessions, 52 AI Prompts
 
-Fable                    842 lines           █████████████████████████   100.00 % 
+Fable                    798 lines           █████████████████████████   100.00 % 
 GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 1,758 characters per prompt
+📚 Verbose Prompter — average 1,542 characters per prompt
 🔁 Iterative Prompter — average 10 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 30/11/2026 07:23:49 UTC
+ Last Updated on 01/12/2026 15:18:53 UTC
 <!--END_SECTION:waka-->
 &nbsp;<div align="center">
   [![Currently Playing](https://now-playing.alextibtab.deno.net/spotify/now-playing.svg)](https://now-playing.alextibtab.deno.net/lastfm/listen)
