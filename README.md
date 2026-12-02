@@ -11,7 +11,7 @@ Welcome to my profile, I'm a software developer my main languages are python, ja
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-447%20hrs%2050%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-229%20hrs%2040%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-230%20hrs%204%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -27,39 +27,40 @@ Welcome to my profile, I'm a software developer my main languages are python, ja
 
 ```text
 💬 Programming Languages: 
-Other                    2 hrs 20 mins       ██████████████████░░░░░░░   72.43 % 
-Markdown                 33 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.21 % 
-TypeScript               8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.47 % 
-Python                   7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.10 % 
-Astro                    3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.70 % 
+Other                    2 hrs 31 mins       ██████████████████░░░░░░░   73.81 % 
+Markdown                 33 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.35 % 
+TypeScript               8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.24 % 
+Python                   7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.90 % 
+Astro                    3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.62 % 
 
 🔥 Editors: 
-Claude Code              1 hr 45 mins        ██████████████░░░░░░░░░░░   54.24 % 
-Opencode Cli             1 hr 20 mins        ██████████░░░░░░░░░░░░░░░   41.59 % 
-OpenCode                 8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.17 % 
+Claude Code              1 hr 55 mins        ██████████████░░░░░░░░░░░   56.53 % 
+Opencode Cli             1 hr 20 mins        ██████████░░░░░░░░░░░░░░░   39.51 % 
+OpenCode                 8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.96 % 
 
 🐱‍💻 Projects: 
-tibtab                   1 hr 54 mins        ███████████████░░░░░░░░░░   58.80 % 
-totd-at-hunt-stats       41 mins             █████░░░░░░░░░░░░░░░░░░░░   21.55 % 
-RUNext                   26 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.63 % 
-dota2-report             11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.02 % 
+tibtab                   1 hr 54 mins        ██████████████░░░░░░░░░░░   56.13 % 
+totd-at-hunt-stats       41 mins             █████░░░░░░░░░░░░░░░░░░░░   20.47 % 
+RUNext                   26 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.95 % 
+dota2-report             11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.72 % 
+Videos                   9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.74 % 
 
 💻 Operating System: 
-Linux                    3 hrs 14 mins       █████████████████████████   100.00 % 
+Linux                    3 hrs 24 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 14 mins (100.0%)
+⏱ AI Coding Time: 3 hrs 24 mins (100.0%)
 
 ✍️ 798 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 1,405,446 Input Tokens, 284,828 Output Tokens
+🔤 1,422,574 Input Tokens, 285,721 Output Tokens
 
-💵 $33.27 Estimated AI Cost This Week
+💵 $33.47 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 52 AI Prompts
+🧠 7 AI Sessions, 55 AI Prompts
 
 Fable                    798 lines           █████████████████████████   100.00 % 
 GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -67,13 +68,13 @@ Haiku                    0 lines             ░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 1,542 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
+📄 Detailed Prompter — average 1,462 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 01/12/2026 15:18:53 UTC
+ Last Updated on 02/12/2026 21:00:43 UTC
 <!--END_SECTION:waka-->
 &nbsp;<div align="center">
   [![Currently Playing](https://now-playing.alextibtab.deno.net/spotify/now-playing.svg)](https://now-playing.alextibtab.deno.net/lastfm/listen)
