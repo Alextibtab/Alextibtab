@@ -16,10 +16,10 @@ Welcome to my profile, I'm a software developer my main languages are python, ja
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                145 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.46 % 
-🌆 Daytime                358 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.95 % 
-🌃 Evening                1180 commits        █████████████░░░░░░░░░░░░   52.56 % 
-🌙 Night                  562 commits         ██████░░░░░░░░░░░░░░░░░░░   25.03 % 
+🌞 Morning                145 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.28 % 
+🌆 Daytime                358 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.51 % 
+🌃 Evening                1212 commits        █████████████░░░░░░░░░░░░   52.51 % 
+🌙 Night                  593 commits         ██████░░░░░░░░░░░░░░░░░░░   25.69 % 
 ```
 
 
@@ -27,40 +27,40 @@ Welcome to my profile, I'm a software developer my main languages are python, ja
 
 ```text
 💬 Programming Languages: 
-Other                    2 hrs 31 mins       ███████████████████████░░   92.15 % 
-Python                   7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.86 % 
-Astro                    3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.02 % 
-Markdown                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.86 % 
-JavaScript               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
+Other                    2 hrs 55 mins       ███████████████████████░░   93.15 % 
+Python                   7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.25 % 
+Astro                    3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
+Markdown                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.75 % 
+JavaScript               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
 
 🔥 Editors: 
-Opencode Cli             1 hr 20 mins        ████████████░░░░░░░░░░░░░   49.33 % 
-Claude Code              1 hr 15 mins        ███████████░░░░░░░░░░░░░░   45.72 % 
-OpenCode                 8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.94 % 
+Claude Code              1 hr 38 mins        █████████████░░░░░░░░░░░░   52.61 % 
+Opencode Cli             1 hr 20 mins        ███████████░░░░░░░░░░░░░░   43.07 % 
+OpenCode                 8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.31 % 
 
 🐱‍💻 Projects: 
-tibtab                   1 hr 54 mins        ██████████████████░░░░░░░   70.08 % 
-RUNext                   26 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.16 % 
-dota2-report             11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.15 % 
-Videos                   9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.91 % 
-totd-at-hunt-stats       1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.70 % 
+tibtab                   2 hrs 18 mins       ██████████████████░░░░░░░   73.54 % 
+RUNext                   26 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.11 % 
+dota2-report             11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.24 % 
+Videos                   9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.16 % 
+totd-at-hunt-stats       1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.61 % 
 
 💻 Operating System: 
-Linux                    2 hrs 44 mins       █████████████████████████   100.00 % 
+Linux                    3 hrs 7 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 44 mins (100.0%)
+⏱ AI Coding Time: 3 hrs 7 mins (100.0%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 1,012,945 Input Tokens, 200,473 Output Tokens
+🔤 1,099,143 Input Tokens, 221,100 Output Tokens
 
-💵 $28.76 Estimated AI Cost This Week
+💵 $30.77 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 45 AI Prompts
+🧠 8 AI Sessions, 52 AI Prompts
 
 Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -68,13 +68,13 @@ Haiku                    0 lines             ░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📄 Detailed Prompter — average 564 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
+📄 Detailed Prompter — average 503 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 05/12/2026 07:00:11 UTC
+ Last Updated on 06/12/2026 06:49:51 UTC
 <!--END_SECTION:waka-->
 &nbsp;<div align="center">
   [![Currently Playing](https://now-playing.alextibtab.deno.net/spotify/now-playing.svg)](https://now-playing.alextibtab.deno.net/lastfm/listen)
