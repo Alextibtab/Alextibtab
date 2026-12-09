@@ -9,17 +9,17 @@
 Welcome to my profile, I'm a software developer my main languages are python, java/typescript and java. Some languages I want to learn more about are Rust, C++ and Go. I mainly know web development but am interested in graphics programming using OpenGL or Vulkan.
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-453%20hrs%2035%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-454%20hrs%2044%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-236%20hrs%2031%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-238%20hrs%2057%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                146 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.22 % 
-🌆 Daytime                365 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.54 % 
-🌃 Evening                1247 commits        █████████████░░░░░░░░░░░░   53.09 % 
-🌙 Night                  591 commits         ██████░░░░░░░░░░░░░░░░░░░   25.16 % 
+🌞 Morning                150 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.30 % 
+🌆 Daytime                365 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.34 % 
+🌃 Evening                1266 commits        █████████████░░░░░░░░░░░░   53.19 % 
+🌙 Night                  599 commits         ██████░░░░░░░░░░░░░░░░░░░   25.17 % 
 ```
 
 
@@ -27,55 +27,55 @@ Welcome to my profile, I'm a software developer my main languages are python, ja
 
 ```text
 💬 Programming Languages: 
-Markdown                 5 hrs 54 mins       █████████████████░░░░░░░░   66.43 % 
-Other                    1 hr 58 mins        ██████░░░░░░░░░░░░░░░░░░░   22.24 % 
-reStructuredText         59 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.17 % 
-Batchfile                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
-INI                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+Markdown                 6 hrs 51 mins       █████████████████░░░░░░░░   67.41 % 
+Other                    2 hrs 5 mins        █████░░░░░░░░░░░░░░░░░░░░   20.58 % 
+reStructuredText         1 hr 5 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.68 % 
+YAML                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.19 % 
+Batchfile                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 
 🔥 Editors: 
-Claude Code              8 hrs 37 mins       ████████████████████████░   97.08 % 
-Opencode Cli             8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.50 % 
-Neovim                   6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.17 % 
-OpenCode                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 % 
+Claude Code              9 hrs 54 mins       ████████████████████████░   97.45 % 
+Opencode Cli             8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.31 % 
+Neovim                   6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.02 % 
+OpenCode                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
 
 🐱‍💻 Projects: 
-airship-delivery         7 hrs 51 mins       ██████████████████████░░░   88.57 % 
-corne-zmk-firmware       32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.07 % 
-bin-dump                 17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.28 % 
-Videos                   9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
-Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
+airship-delivery         7 hrs 57 mins       ████████████████████░░░░░   78.26 % 
+corne-zmk-firmware       1 hr 41 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.57 % 
+bin-dump                 17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.86 % 
+Videos                   10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.79 % 
+quickshell               2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.37 % 
 
 💻 Operating System: 
-Linux                    8 hrs 52 mins       █████████████████████████   100.00 % 
+Linux                    10 hrs 10 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 52 mins (100.0%)
+⏱ AI Coding Time: 10 hrs 10 mins (100.0%)
 
-✍️ 112 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 398 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 1,673,052 Input Tokens, 620,730 Output Tokens
+🔤 2,083,174 Input Tokens, 738,872 Output Tokens
 
-💵 $54.01 Estimated AI Cost This Week
+💵 $62.50 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 38 AI Prompts
+🧠 12 AI Sessions, 53 AI Prompts
 
-Fable                    112 lines           █████████████████████████   100.00 % 
+Fable                    401 lines           █████████████████████████   100.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,658 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
+📚 Verbose Prompter — average 1,936 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 08/12/2026 10:32:35 UTC
+ Last Updated on 09/12/2026 10:40:04 UTC
 <!--END_SECTION:waka-->
 &nbsp;<div align="center">
   [![Currently Playing](https://now-playing.alextibtab.deno.net/spotify/now-playing.svg)](https://now-playing.alextibtab.deno.net/lastfm/listen)
