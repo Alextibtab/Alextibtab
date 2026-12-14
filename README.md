@@ -27,55 +27,55 @@ Welcome to my profile, I'm a software developer my main languages are python, ja
 
 ```text
 💬 Programming Languages: 
-Markdown                 8 hrs 51 mins       █████████████████░░░░░░░░   68.97 % 
-Other                    2 hrs 11 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.00 % 
-reStructuredText         59 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.72 % 
-ActionScript             25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
-ActionScript 3           22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.93 % 
+Markdown                 3 hrs 48 mins       ███████████████░░░░░░░░░░   58.07 % 
+Other                    1 hr 38 mins        ██████░░░░░░░░░░░░░░░░░░░   25.06 % 
+ActionScript             25 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.41 % 
+ActionScript 3           22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
+reStructuredText         17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.50 % 
 
 🔥 Editors: 
-Claude Code              11 hrs 47 mins      ███████████████████████░░   91.77 % 
-Neovim                   54 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.01 % 
-Opencode Cli             8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.04 % 
-OpenCode                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
+Claude Code              5 hrs 30 mins       █████████████████████░░░░   83.90 % 
+Neovim                   54 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.73 % 
+Opencode Cli             8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.04 % 
+OpenCode                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.34 % 
 
 🐱‍💻 Projects: 
-airship-delivery         10 hrs 49 mins      █████████████████████░░░░   84.27 % 
-corne-zmk-firmware       55 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.15 % 
-PBRecorder               47 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.21 % 
-bin-dump                 17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
-Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
+airship-delivery         5 hrs 4 mins        ███████████████████░░░░░░   77.41 % 
+PBRecorder               47 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.15 % 
+corne-zmk-firmware       22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.79 % 
+bin-dump                 17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.44 % 
+Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
 
 💻 Operating System: 
-Linux                    12 hrs 51 mins      █████████████████████████   100.00 % 
+Linux                    6 hrs 33 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 14 mins (95.25%)
+⏱ AI Coding Time: 5 hrs 57 mins (90.71%)
 
-✍️ 128 lines written by AI, 5 lines written by hand (96.24% AI-written)
+✍️ 16 lines written by AI, 5 lines written by hand (76.19% AI-written)
 
-🔤 2,373,810 Input Tokens, 814,706 Output Tokens
+🔤 1,037,004 Input Tokens, 342,294 Output Tokens
 
-💵 $74.63 Estimated AI Cost This Week
+💵 $34.02 Estimated AI Cost This Week
 
-🧠 9 AI Sessions, 60 AI Prompts
+🧠 6 AI Sessions, 36 AI Prompts
 
-Fable                    128 lines           █████████████████████████   100.00 % 
+Fable                    16 lines            █████████████████████████   100.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 96.24% of written lines came from AI
-📚 Verbose Prompter — average 2,098 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
-🚀 High AI Trust — 4.48% of changed lines were hand-edited
+🤖 AI-Driven — 76.19% of written lines came from AI
+📄 Detailed Prompter — average 1,452 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🚀 High AI Trust — 27.27% of changed lines were hand-edited
 ```
 
 
- Last Updated on 13/12/2026 12:43:58 UTC
+ Last Updated on 14/12/2026 13:24:24 UTC
 <!--END_SECTION:waka-->
 &nbsp;<div align="center">
   [![Currently Playing](https://now-playing.alextibtab.deno.net/spotify/now-playing.svg)](https://now-playing.alextibtab.deno.net/lastfm/listen)
