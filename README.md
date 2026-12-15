@@ -16,10 +16,10 @@ Welcome to my profile, I'm a software developer my main languages are python, ja
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                152 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.22 % 
-🌆 Daytime                388 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.88 % 
-🌃 Evening                1291 commits        █████████████░░░░░░░░░░░░   52.82 % 
-🌙 Night                  613 commits         ██████░░░░░░░░░░░░░░░░░░░   25.08 % 
+🌞 Morning                152 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.10 % 
+🌆 Daytime                388 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.58 % 
+🌃 Evening                1329 commits        █████████████░░░░░░░░░░░░   53.35 % 
+🌙 Night                  622 commits         ██████░░░░░░░░░░░░░░░░░░░   24.97 % 
 ```
 
 
@@ -27,55 +27,52 @@ Welcome to my profile, I'm a software developer my main languages are python, ja
 
 ```text
 💬 Programming Languages: 
-Markdown                 3 hrs 48 mins       ███████████████░░░░░░░░░░   58.07 % 
-Other                    1 hr 38 mins        ██████░░░░░░░░░░░░░░░░░░░   25.06 % 
-ActionScript             25 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.41 % 
-ActionScript 3           22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
-reStructuredText         17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.50 % 
+Markdown                 5 hrs 45 mins       █████████████████████░░░░   82.39 % 
+ActionScript             25 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.02 % 
+Other                    23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.62 % 
+ActionScript 3           22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.38 % 
+Bash                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
 
 🔥 Editors: 
-Claude Code              5 hrs 30 mins       █████████████████████░░░░   83.90 % 
-Neovim                   54 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.73 % 
-Opencode Cli             8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.04 % 
-OpenCode                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.34 % 
+Claude Code              6 hrs 9 mins        ██████████████████████░░░   88.01 % 
+Neovim                   50 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.99 % 
 
 🐱‍💻 Projects: 
-airship-delivery         5 hrs 4 mins        ███████████████████░░░░░░   77.41 % 
-PBRecorder               47 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.15 % 
-corne-zmk-firmware       22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.79 % 
-bin-dump                 17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.44 % 
-Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
+airship-delivery         5 hrs               ██████████████████░░░░░░░   71.52 % 
+PBRecorder               47 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.40 % 
+Larp                     45 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.88 % 
+corne-zmk-firmware       23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.62 % 
+Unknown Project          2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
 
 💻 Operating System: 
-Linux                    6 hrs 33 mins       █████████████████████████   100.00 % 
+Linux                    6 hrs 59 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 57 mins (90.71%)
+⏱ AI Coding Time: 6 hrs 20 mins (90.69%)
 
-✍️ 16 lines written by AI, 5 lines written by hand (76.19% AI-written)
+✍️ 57 lines written by AI, 5 lines written by hand (91.94% AI-written)
 
-🔤 1,037,004 Input Tokens, 342,294 Output Tokens
+🔤 1,427,772 Input Tokens, 415,029 Output Tokens
 
-💵 $34.02 Estimated AI Cost This Week
+💵 $43.73 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 36 AI Prompts
+🧠 8 AI Sessions, 45 AI Prompts
 
-Fable                    16 lines            █████████████████████████   100.00 % 
-DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Fable                    57 lines            █████████████████████████   100.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 76.19% of written lines came from AI
-📄 Detailed Prompter — average 1,452 characters per prompt
+🤖 AI-Driven — 91.94% of written lines came from AI
+📄 Detailed Prompter — average 1,442 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 27.27% of changed lines were hand-edited
+🚀 High AI Trust — 9.52% of changed lines were hand-edited
 ```
 
 
- Last Updated on 14/12/2026 13:24:24 UTC
+ Last Updated on 15/12/2026 19:07:17 UTC
 <!--END_SECTION:waka-->
 &nbsp;<div align="center">
   [![Currently Playing](https://now-playing.alextibtab.deno.net/spotify/now-playing.svg)](https://now-playing.alextibtab.deno.net/lastfm/listen)
