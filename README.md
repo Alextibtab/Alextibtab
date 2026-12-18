@@ -16,10 +16,10 @@ Welcome to my profile, I'm a software developer my main languages are python, ja
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                158 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.17 % 
-🌆 Daytime                403 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.73 % 
-🌃 Evening                1355 commits        █████████████░░░░░░░░░░░░   52.89 % 
-🌙 Night                  646 commits         ██████░░░░░░░░░░░░░░░░░░░   25.21 % 
+🌞 Morning                166 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.99 % 
+🌆 Daytime                427 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.42 % 
+🌃 Evening                1459 commits        █████████████░░░░░░░░░░░░   52.67 % 
+🌙 Night                  718 commits         ██████░░░░░░░░░░░░░░░░░░░   25.92 % 
 ```
 
 
@@ -27,47 +27,26 @@ Welcome to my profile, I'm a software developer my main languages are python, ja
 
 ```text
 💬 Programming Languages: 
-ActionScript             25 mins             █████████░░░░░░░░░░░░░░░░   35.75 % 
-Other                    22 mins             ████████░░░░░░░░░░░░░░░░░   32.26 % 
-ActionScript 3           22 mins             ████████░░░░░░░░░░░░░░░░░   31.95 % 
-TOML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Neovim                   47 mins             █████████████████░░░░░░░░   67.74 % 
-Claude Code              22 mins             ████████░░░░░░░░░░░░░░░░░   32.26 % 
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-PBRecorder               47 mins             █████████████████░░░░░░░░   67.74 % 
-corne-zmk-firmware       22 mins             ████████░░░░░░░░░░░░░░░░░   32.26 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Linux                    1 hr 10 mins        █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 34 mins (48.19%)
-
-✍️ 16 lines written by AI, 5 lines written by hand (76.19% AI-written)
-
-🔤 89,937 Input Tokens, 23,410 Output Tokens
-
-💵 $1.93 Estimated AI Cost This Week
-
-🧠 2 AI Sessions, 9 AI Prompts
-
-Fable                    16 lines            █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 76.19% of written lines came from AI
-📝 Concise Prompter — average 85 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 27.27% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 17/12/2026 05:21:26 UTC
+ Last Updated on 18/12/2026 04:48:06 UTC
 <!--END_SECTION:waka-->
 &nbsp;<div align="center">
   [![Currently Playing](https://now-playing.alextibtab.deno.net/spotify/now-playing.svg)](https://now-playing.alextibtab.deno.net/lastfm/listen)
